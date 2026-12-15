@@ -35,8 +35,8 @@ pub fn sehx_u8_buf(buf: &'_ [u8]) -> impl Iterator<Item = u8> + '_ {
 
 #[cfg(test)]
 mod tests {
-    use std::fs;
     use super::*;
+    use std::fs;
     #[test]
     fn it_works() {
         let bin = fs::read("test/moto.bin").unwrap();
